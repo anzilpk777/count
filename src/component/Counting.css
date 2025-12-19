@@ -1,0 +1,55 @@
+.counter-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(46, 139, 186);
+    padding: 40px;
+    border-radius: 10px;
+    height: 20px;
+     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+     
+
+}
+
+.circle {
+    width: 90px;
+    height: 90px;
+    background-color: white;
+    color: rgb(46, 139, 186);
+    font-size: 2rem;
+    font-weight: bolder;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.control {
+    font-size: 4rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    transition: transform 0.2s;
+}
+
+/* .control:hover {
+    transform: scale(1.2);
+} */
+
+body {
+    background-color: rgb(46, 139, 186);
+}
+
+.btn {
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(219, 235, 249);
+}
